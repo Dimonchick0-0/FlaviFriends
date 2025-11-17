@@ -8,10 +8,10 @@
             <InsightsFilterSettings>
               <option name="connection">
                 <ConnectionSetting>
-                  <option name="appId" value="PLACEHOLDER" />
-                  <option name="mobileSdkAppId" value="" />
-                  <option name="projectId" value="" />
-                  <option name="projectNumber" value="" />
+                  <option name="appId" value="com.example.flavifriends" />
+                  <option name="mobileSdkAppId" value="1:488569798324:android:38640e98b1c1774fc521e1" />
+                  <option name="projectId" value="flavifriends-c8aa1" />
+                  <option name="projectNumber" value="488569798324" />
                 </ConnectionSetting>
               </option>
               <option name="signal" value="SIGNAL_UNSPECIFIED" />
